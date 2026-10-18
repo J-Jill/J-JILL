@@ -1,13 +1,13 @@
 # Hi, I'm Jillian
 
-**Software Engineer · React & TypeScript · AI-powered interfaces**  
+**Software Engineer · AI-powered interfaces**  
 🍁 Valid Canadian Work Permit
 
 ---
 
 ### What I build
 
-At **Accenture Spain** I've spent 3+ years shipping enterprise AI-powered applications — real-time chat interfaces over WebSockets, AI-driven document processing tools, and form automation workflows deployed to international clients. I've led feature delivery end-to-end, onboarded new team members, and recently contributed to AI agent architectures using SVF methodology.
+At **Accenture Spain**, I've spent 3+ years shipping enterprise AI-powered applications — real-time chat interfaces over WebSockets, AI-driven document processing tools, and form automation workflows deployed to international clients. I've led feature delivery end-to-end, onboarded new team members, and recently contributed to AI agent architectures using SVF methodology.
 
 ---
 
