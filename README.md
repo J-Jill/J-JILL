@@ -1,7 +1,5 @@
 # Hi, I'm Jillian 👋
- 
-**Full Stack Developer | LLM Integrations**  
- 
+  
 I build AI features from the interface to the cloud. Given the choice, I'll take the clear solution over the clever one.
  
 ---
