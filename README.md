@@ -40,4 +40,4 @@ A 3D globe with the 50 latest verified wildlife sightings, live from the iNatura
  
 In English o en español.
  
-[Portfolio](https://jillianram-dev.com) · [LinkedIn](https://linkedin.com/in/jillian-ram) · [jillian@jillianram-dev.com](mailto:jillian@jillianram-dev.com)
+[Portfolio](https://jillianram-dev.com) · [LinkedIn](https://linkedin.com/in/jillian-ram) · [jillian@jillianram-dev.com](mailto:jillianswd@outlook.com)
